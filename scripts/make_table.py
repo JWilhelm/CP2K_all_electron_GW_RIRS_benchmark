@@ -54,7 +54,7 @@ for m in MATERIALS:
 print("\n".join(rows))
 
 print("\nParts of the exchange self-energy of the steep functions, VBM / CBM at Γ (eV):\n")
-labels = ["one-centre", "(ĝ|ĝ)", "2Re(ρᵛ|ĝ)", "q → 0 head"]
+labels = ["one-centre", "(ĝ\\|ĝ)", "2Re(ρᵛ\\|ĝ)", "q → 0 head"]
 print("| material | " + " | ".join(labels) + " |")
 print("|---|" + "---|" * len(labels))
 for m in MATERIALS:
