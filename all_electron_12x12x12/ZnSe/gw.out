@@ -20,9 +20,9 @@
 
   **** **** ******  **  PROGRAM STARTED AT               2026-12-15 18:35:00.447
  ***** ** ***  *** **   PROGRAM STARTED ON                               n2hcn02
- **    ****   ******    PROGRAM STARTED BY                              eprop2d1
+ **    ****   ******    PROGRAM STARTED BY                              <user>
  ***** **    ** ** **   PROGRAM PROCESS ID                                 18189
-  **** **  *******  **  PROGRAM STARTED IN /scratch/hpc-prf-dyncrys/eprop2d1_Jan
+  **** **  *******  **  PROGRAM STARTED IN <scratch>/<user>_Jan
                                            /39_gw_p44/0063_ae_gw_pr/benchmark/Zn
                                            Se
 
@@ -35,16 +35,16 @@
  CP2K| Program compiled on                                                      
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in    /scratch/hpc-prf-dyncrys/eprop2d1_Jan/39_gw_p44/00
+ CP2K| Program compiled in    <run_folder>
  CP2K|                        00_build_noctua/build
- CP2K| Program executable     /scratch/hpc-prf-dyncrys/eprop2d1_Jan/39_gw_p44/00
+ CP2K| Program executable     <run_folder>
  CP2K|                        00_build_noctua/runtime_aegw/cp2k.psmp
- CP2K| Data directory path    /scratch/hpc-prf-dyncrys/eprop2d1_Jan/39_gw_p44/00
+ CP2K| Data directory path    <run_folder>
  CP2K|                        00_build_noctua/source/data
  CP2K| Input file name                                                    gw.inp
 
  GLOBAL| Force Environment number                                              1
- GLOBAL| Basis set file name            /scratch/hpc-prf-dyncrys/eprop2d1_Jan/39
+ GLOBAL| Basis set file name            <run_folder>
  GLOBAL| Potential file name                                      ALL_POTENTIALS
  GLOBAL| MM Potential file name                                     MM_POTENTIAL
  GLOBAL| Coordinate file name                                      __STD_INPUT__
@@ -9450,8 +9450,8 @@
  -------------------------------------------------------------------------------
   **** **** ******  **  PROGRAM ENDED AT                 2026-12-15 20:19:29.964
  ***** ** ***  *** **   PROGRAM RAN ON                                   n2hcn02
- **    ****   ******    PROGRAM RAN BY                                  eprop2d1
+ **    ****   ******    PROGRAM RAN BY                                  <user>
  ***** **    ** ** **   PROGRAM PROCESS ID                                 18189
-  **** **  *******  **  PROGRAM STOPPED IN /scratch/hpc-prf-dyncrys/eprop2d1_Jan
+  **** **  *******  **  PROGRAM STOPPED IN <scratch>/<user>_Jan
                                            /39_gw_p44/0063_ae_gw_pr/benchmark/Zn
                                            Se

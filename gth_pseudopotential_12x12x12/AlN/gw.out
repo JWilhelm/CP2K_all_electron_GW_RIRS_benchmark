@@ -20,9 +20,9 @@
 
   **** **** ******  **  PROGRAM STARTED AT               2026-12-15 13:54:48.740
  ***** ** ***  *** **   PROGRAM STARTED ON                                cn0119
- **    ****   ******    PROGRAM STARTED BY                              eprop2d1
+ **    ****   ******    PROGRAM STARTED BY                              <user>
  ***** **    ** ** **   PROGRAM PROCESS ID                                235562
-  **** **  *******  **  PROGRAM STARTED IN /scratch/hpc-prf-dyncrys/eprop2d1_Jan
+  **** **  *******  **  PROGRAM STARTED IN <scratch>/<user>_Jan
                                            /39_gw_p44/0063_ae_gw_pr/benchmark_gt
                                            h/AlN
 
@@ -35,11 +35,11 @@
  CP2K| Program compiled on                                                login1
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in    /scratch/hpc-prf-dyncrys/eprop2d1_Jan/39_gw_p44/00
+ CP2K| Program compiled in    <run_folder>
  CP2K|                        63_ae_gw_pr/build
- CP2K| Program executable     /scratch/hpc-prf-dyncrys/eprop2d1_Jan/39_gw_p44/00
+ CP2K| Program executable     <run_folder>
  CP2K|                        63_ae_gw_pr/runtime_aegw5/cp2k.psmp
- CP2K| Data directory path    /scratch/hpc-prf-dyncrys/eprop2d1_Jan/39_gw_p44/00
+ CP2K| Data directory path    <run_folder>
  CP2K|                        63_ae_gw_pr/cp2k/data
  CP2K| Input file name                                                    gw.inp
 
@@ -1530,8 +1530,8 @@
  -------------------------------------------------------------------------------
   **** **** ******  **  PROGRAM ENDED AT                 2026-12-15 14:43:33.055
  ***** ** ***  *** **   PROGRAM RAN ON                                    cn0119
- **    ****   ******    PROGRAM RAN BY                                  eprop2d1
+ **    ****   ******    PROGRAM RAN BY                                  <user>
  ***** **    ** ** **   PROGRAM PROCESS ID                                235562
-  **** **  *******  **  PROGRAM STOPPED IN /scratch/hpc-prf-dyncrys/eprop2d1_Jan
+  **** **  *******  **  PROGRAM STOPPED IN <scratch>/<user>_Jan
                                            /39_gw_p44/0063_ae_gw_pr/benchmark_gt
                                            h/AlN
